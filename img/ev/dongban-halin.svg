@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="764" height="206" viewBox="0 0 382 103">
+<title>동반할인</title>
+<g transform="matrix(1 0 -0.21255656 1 17 2)" fill="#000000">
+  <g id="dong" transform="translate(0 0)">
+    <path id="d" fill-rule="evenodd" d="M84 1L83 14H34Q25 14 25 17.9C25 21.6 31 21.8 48 21.8Q69 21.8 84 20.5V33Q72 34 54 34V40H86V54H1V40H33V34C13 34 4 31 4 18Q4 1 26 1Z M44 58C72 58 85 64 85 79Q85 100 43 100Q2 100 2 80C2 64 17 58 44 58Z M43.5 74C28 74 23 76 23 79.5S28 85 43.5 85S64 83.5 64 79.5S59 74 43.5 74Z"/>
+  </g>
+  <g id="ban" transform="translate(92 0)">
+    <path id="b" fill-rule="evenodd" d="M1 1H19V12.5H35V1H53V36C53 51 45 59 27 59C9 59 1 52 1 36Z M19 26V36C19 42 22 45 27 45Q35 45 35 36V26Z"/>
+    <path id="a1" fill-rule="evenodd" d="M58 1H78V29Q82 23 88.5 20.5L90 39.5Q83 40 78 46V66H58Z"/>
+    <path id="n1" fill-rule="evenodd" d="M5 64H26C26 75 33 81 53 81Q69 81 81 77L85 95C74 98 63 100 48 100C18 100 4 91 5 64Z"/>
+  </g>
+  <g id="hal" transform="translate(188 0)">
+    <path id="h" fill-rule="evenodd" d="M16 7V-1H39V7H55V18H0V7Z M27 21.5C44 21.5 53 26 53 36.5C53 46.5 44 51.5 27 51.5C10 51.5 1 46.5 1 36.5S10 21.5 27 21.5Z M27 32C20 32 18 34 18 36.5Q18 41 27 41Q36 41 36 36.5T27 32Z"/>
+    <path id="a2" fill-rule="evenodd" d="M59 1H79V29Q83 23 89.5 20.5L91 39.5Q84 40 79 46V52H59Z"/>
+    <path id="l" fill-rule="evenodd" d="M4 56H63C77 56 83 59 83 68C83 78 72 80 54 81C38 82 28 82 25 85C36 87.5 65 87 83 84L84 97Q65 100 39 100C12 100 3 97 3 87C3 77 11 74 33 73L52 72Q61 71.5 61 68.5H4Z"/>
+  </g>
+  <g id="in" transform="translate(284 0)">
+    <path id="i" fill-rule="evenodd" d="M27.5 0C45 0 54 10 54 30C54 50 44 60 27.5 60C10 60 1 50 1 30C1 10 11 0 27.5 0Z M27.5 14C22.7 14 20.5 19 20.5 30C20.5 41 22.7 46 27.5 46C32.5 46 34.5 41 34.5 30C34.5 19 32.5 14 27.5 14Z M60 1H80V67H60Z"/>
+    <path id="n2" fill-rule="evenodd" d="M5 64H26C26 75 33 81 53 81Q69 81 81 77L85 95C74 98 63 100 48 100C18 100 4 91 5 64Z"/>
+  </g>
+</g>
+</svg>
